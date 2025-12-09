@@ -1,0 +1,28 @@
+{
+    "jobs":[
+        {
+            "id":1,
+            "title":"Mr. React Developer",
+            "salary": 5000000,
+            "location": "Douala Cmr"
+        },
+        {
+            "id":2,
+            "title":"Mr. Python Developer",
+            "salary": 4500000,
+            "location": "Bamenda Cmr"
+        },
+        {
+            "id":3,
+            "title":"Mr. Js Developer",
+            "salary": 5500000,
+            "location": "Buea Cmr"
+        },
+        {
+            "id":4,
+            "title":"Mr. Php Developer",
+            "salary": 3500000,
+            "location": "Garoua Cmr"
+        }
+    ]
+}
